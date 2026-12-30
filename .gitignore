@@ -1,0 +1,6 @@
+.qrtools/
+menu-site/
+original-local.html
+build.cjs
+verify.cjs
+*.tar
