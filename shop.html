@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><title>今川焼｜店頭掲示案と注文用紙</title>
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>今川焼｜店頭掲示と注文用紙</title>
 <style>
 @page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;font-family:"Yu Gothic",sans-serif;color:#32201b;width:210mm}
 main{height:296mm;padding:16mm;text-align:center;background:#fffaed;break-after:page}
@@ -9,12 +9,11 @@ section{display:grid;grid-template-columns:1fr 1fr;padding:7mm 5mm}article{paddi
 </style>
 <main><header>今川焼　｜　お持ち帰り</header><h1>お待ちの間に<br>スマホで注文メモ</h1>
 <p>今川焼・焼きそば・ソーダ・ホットドリンク</p>
-<aside><img alt="注文メモを開く" src="menu-qr.png" style="width:70mm;display:block"></aside><div style="font:12pt Arial;border:none;display:block">https://imagawayaki-memo-ara.arahauru.chatgpt.site</div>
-<ol><li><b>01</b>カメラで読み取る</li><li><b>02</b>商品と数量を選ぶ</li><li><b>03</b>順番が来たらメモを見せる</li></ol>
+<aside><img alt="注文メモを開く" src="demo-qr.png" style="width:70mm;display:block"></aside><div style="font:12pt Arial;border:none;display:block">https://ara1420.github.io/imagawayaki-menu/</div>
+<ol><li><b>01</b>カメラで読み取る</li><li><b>02</b>商品と数量を選ぶ</li><li><b>03</b>注文メモと金額を確認する</li></ol>
 <footer>ご注文は店頭で承ります</footer>
-<p>スクリーンショットでも大丈夫です。<br>紙の注文用紙や口頭でもご注文いただけます。</p></main>
+<p>操作デモのため、注文や予約は送信されません。<br>紙の注文用紙や口頭でもご注文いただけます。</p></main>
 <section></section><script>
 const names=['あずきあん','カスタードクリーム','キャラメルクリーム','なめらかWチーズ','ウィンナーチーズ','栗入り粒あん']
 document.querySelector('section').innerHTML=(`<article><h2>今川焼　お持ち帰りメモ</h2><p>ご希望の個数を書いて、受付にお渡しください。</p><div>商品名<span>単価</span><span>個数</span></div>${names.map((n,i)=>`<div>${n}<span>${i<3?170:270}円</span><span>個</span></div>`).join('')}<em>合計　　　　個　　　　　円</em><p>ほかの商品のご注文はスタッフまで。</p></article>`).repeat(4)
 </script></html>
-
