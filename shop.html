@@ -1,0 +1,20 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>今川焼｜店頭掲示案と注文用紙</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;font-family:"Yu Gothic",sans-serif;color:#32201b;width:210mm}
+main{height:296mm;padding:16mm;text-align:center;background:#fffaed;break-after:page}
+header{font-size:18pt;color:#953a22;letter-spacing:.15em;font-weight:bold;border-block:2px solid;padding:3mm}
+h1{font-size:34pt;line-height:1.35;margin:10mm 0 6mm}aside{width:70mm;height:70mm;border:none;margin:5mm auto 1mm;background:white;display:grid;place-content:center;font-size:15pt}
+ol{list-style:none;margin:8mm auto;width:160mm;text-align:left;padding:0}li{font-size:18pt;font-weight:bold;line-height:2.1}b{color:#a33418;margin-right:5mm}p{font-size:15pt}footer{background:#872f1d;color:white;font-size:18pt;font-weight:bold;padding:4mm}
+section{display:grid;grid-template-columns:1fr 1fr;padding:7mm 5mm}article{padding:6mm;border:1px dashed #aaa;height:140mm}h2{font-size:15pt;margin:0}article p{margin:2mm 0;font-size:10pt}div{display:grid;grid-template-columns:1fr 14mm 17mm;line-height:11mm;border-bottom:1px solid #aaa;font-size:10pt;font-weight:bold}span{text-align:right}em{display:block;margin-top:4mm;font-style:normal;text-align:right;font-size:12pt;font-weight:bold}
+</style>
+<main><header>今川焼　｜　お持ち帰り</header><h1>お待ちの間に<br>スマホで注文メモ</h1>
+<p>今川焼・焼きそば・ソーダ・ホットドリンク</p>
+<aside><img alt="注文メモを開く" src="menu-qr.png" style="width:70mm;display:block"></aside><div style="font:12pt Arial;border:none;display:block">https://imagawayaki-memo-ara.arahauru.chatgpt.site</div>
+<ol><li><b>01</b>カメラで読み取る</li><li><b>02</b>商品と数量を選ぶ</li><li><b>03</b>順番が来たらメモを見せる</li></ol>
+<footer>ご注文は店頭で承ります</footer>
+<p>スクリーンショットでも大丈夫です。<br>紙の注文用紙や口頭でもご注文いただけます。</p></main>
+<section></section><script>
+const names=['あずきあん','カスタードクリーム','キャラメルクリーム','なめらかWチーズ','ウィンナーチーズ','栗入り粒あん']
+document.querySelector('section').innerHTML=(`<article><h2>今川焼　お持ち帰りメモ</h2><p>ご希望の個数を書いて、受付にお渡しください。</p><div>商品名<span>単価</span><span>個数</span></div>${names.map((n,i)=>`<div>${n}<span>${i<3?170:270}円</span><span>個</span></div>`).join('')}<em>合計　　　　個　　　　　円</em><p>ほかの商品のご注文はスタッフまで。</p></article>`).repeat(4)
+</script></html>
+
