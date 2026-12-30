@@ -9,7 +9,7 @@
 3. 「受付で見せるメモを表示」を押すと選んだ商品だけがカテゴリごとに並ぶ。画面を閉じる前に必要ならスクリーンショットを撮る。再読み込みで選択は消える。
 4. 受付担当は画面・画像・紙を見て「あずき2個、カスタード1個、Wチーズ1個、計4個で780円ですね」と確認し、従来のレジや伝票に入力する。焼き始めるのは受付後。専用端末や受信を監視する担当は設けない。
 
-[選択画面](menu.png) ／ [提示画面](memo.png) ／ [操作できる試作](index.html) ／ [掲示と用紙の印刷案](shop.pdf)
+[選択画面](menu.png) ／ [提示画面](memo.png) ／ [注文メモ](index.html) ／ [店頭掲示と注文用紙](shop.pdf)
 
 ## 試す範囲
 
@@ -35,12 +35,12 @@
 
 ## 導入と検証
 
-[GitHub Pages 操作デモ](https://ara1420.github.io/imagawayaki-menu/) ／ [デモ用QR](demo-qr.png)
+[GitHub Pages 使い方ガイド](https://ara1420.github.io/imagawayaki-menu/) ／ [ガイド用QR](demo-qr.png)
 
-[店頭ポスター](poster.pdf) と [注文用紙付きPDF](shop.pdf) のQRコードはGitHub Pagesの操作デモを開きます。
+[店頭ポスター](poster.pdf) と [注文用紙付きPDF](shop.pdf) のQRコードは店頭用の注文メモを開きます。
 
 [Sites版の注文メモ](https://imagawayaki-memo-ara.arahauru.chatgpt.site) ／ [Sites版QRコード](menu-qr.png)
 
-GitHubリポジトリは公開。GitHub Pages では main の docs ディレクトリから操作デモを配信し、Sitesでは商品写真を含む index.html のみ公開。注文内容はブラウザ内で計算し、店舗には送信しない。GitHubへのpushだけではSites版は更新されない。変更後は index.html を Sites プロジェクトの dist/index.html に反映して同じサイトに再公開する。URLが変わる場合はQRと掲示物を作り直す。
+GitHubリポジトリは公開。GitHub Pages では main の docs ディレクトリから使い方ガイドを配信し、Sitesでは商品写真を含む index.html のみ公開。注文内容はブラウザ内で計算し、店舗には送信しない。GitHubへのpushだけではSites版は更新されない。変更後は index.html を Sites プロジェクトの dist/index.html に反映して同じサイトに再公開する。URLが変わる場合はQRと掲示物を作り直す。
 
 掲示前に現行価格を照合し、印刷したQRを実際の掲示位置で読み取る。試行時は口頭とメモ提示各20件を目安に、声かけから確定までの秒数、聞き直し、訂正と操作補助の件数を比較する。
