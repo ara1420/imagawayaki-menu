@@ -35,8 +35,13 @@
 
 ## 導入と検証
 
+[GitHub Pages 操作デモ](https://ara1420.github.io/imagawayaki-menu/) ／ [デモ用QR](demo-qr.png)
+
+店頭用のポスターとQRは引き続きSites版に接続します。
+
 [公開中の注文メモ](https://imagawayaki-memo-ara.arahauru.chatgpt.site) ／ [A4掲示用](poster.pdf) ／ [QRコード](menu-qr.png)
 
-GitHubは非公開で、Sitesでは商品写真を含む index.html のみ公開。注文内容はブラウザ内で計算し、店舗には送信しない。GitHubへのpushだけでは公開版は更新されない。変更後は index.html を Sites プロジェクトの dist/index.html に反映して同じサイトに再公開する。URLが変わる場合はQRと掲示物を作り直す。
+GitHubリポジトリは公開。GitHub Pages では main の docs ディレクトリから操作デモを配信し、Sitesでは商品写真を含む index.html のみ公開。注文内容はブラウザ内で計算し、店舗には送信しない。GitHubへのpushだけではSites版は更新されない。変更後は index.html を Sites プロジェクトの dist/index.html に反映して同じサイトに再公開する。URLが変わる場合はQRと掲示物を作り直す。
 
 掲示前に現行価格を照合し、印刷したQRを実際の掲示位置で読み取る。試行時は口頭とメモ提示各20件を目安に、声かけから確定までの秒数、聞き直し、訂正と操作補助の件数を比較する。
+
